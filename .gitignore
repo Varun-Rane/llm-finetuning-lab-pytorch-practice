@@ -1,0 +1,15 @@
+.venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+checkpoints/
+outputs/
+wandb/
+
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
